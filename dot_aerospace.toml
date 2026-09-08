@@ -240,7 +240,7 @@ on-mode-changed = []
 
 [[on-window-detected]]
     if.app-id = 'org.kde.okular'
-    run = ['move-node-to-workspace U', 'layout accordion vertical']
+    run = ['move-node-to-workspace O', 'layout accordion vertical']
 
 [[on-window-detected]]
     run = 'layout floating'
