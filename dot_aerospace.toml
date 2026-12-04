@@ -239,6 +239,10 @@ on-mode-changed = []
     run = ['move-node-to-workspace R', 'layout accordion vertical']
 
 [[on-window-detected]]
+    if.app-id = 'dev.zed.Zed'
+    run = ['move-node-to-workspace T', 'layout accordion vertical']
+
+[[on-window-detected]]
     if.app-id = 'org.kde.okular'
     run = ['move-node-to-workspace O', 'layout accordion vertical']
 
