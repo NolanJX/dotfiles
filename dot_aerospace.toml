@@ -246,6 +246,7 @@ on-mode-changed = []
     run = 'layout floating'
 
 [workspace-to-monitor-force-assignment]
+    # Workspaces 1 and 2 are scratch space, never reserved for a single app
     1 = 'main'
     2 = ['secondary', 'main']
 
