@@ -8,3 +8,6 @@ export DO_NOT_TRACK=1
 export HOMEBREW_NO_ANALYTICS=1
 eval "$(/opt/homebrew/bin/brew shellenv zsh)"
 
+# DeepEval
+export DEEPEVAL_TELEMETRY_OPT_OUT=1
+
