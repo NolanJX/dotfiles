@@ -1,6 +1,7 @@
 function zcc
   set -x CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC 1
   set -x ANTHROPIC_BASE_URL 'https://api.z.ai/api/anthropic'
+  set -x CLAUDE_CODE_SIMPLE_SYSTEM_PROMPT 0
   set -x CLAUDE_CODE_AUTO_COMPACT_WINDOW '512000'
 
   if string match -q "$HOME/projects/personal/*" $PWD
