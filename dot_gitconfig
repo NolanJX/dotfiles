@@ -2,6 +2,7 @@
 	st = status
 	ps = -p status
 	co = checkout
+	ap = apply
 	last = cat-file commit HEAD
 	qc = "!f() { git clone --branch \"$2\" --single-branch --depth 1 \"$1\" ${3:+\"$3\"}; }; f"
 [core]
